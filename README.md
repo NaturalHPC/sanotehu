@@ -123,7 +123,7 @@ commits.
 
 ### GitHub
 
-The automation for all this relies on four workflow files, which you'll find in
+The automation for all this relies on five workflow files, which you'll find in
 `.github/workflows`, and need to put in the same directory in your repository. You'll
 want to replace the instances of "Sanotehu" in `create_release_description.yml` and
 `do_release.yml` with the name of your package. In `do_release.yml`, you may want to add
