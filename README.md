@@ -137,7 +137,7 @@ key](https://github.com/orgs/community/discussions/25305#discussioncomment-10728
 This needs to be generated locally, using (on GNU/Linux):
 
 ```
-ssh-keygen -t ed25519 -C "myemail@example.com" -f deploy_key
+ssh-keygen -t ecdsa -b 384 -C "myemail@example.com" -f deploy_key
 ```
 
 where you replace the email address with your own. This will ask you for a password,
