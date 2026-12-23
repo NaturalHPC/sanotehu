@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 2
           # This contains the private key corresponding to a public key that has been
           # registered as a deploy key, and which has been exempted from branch
-          # prediction, so that we can merge main back into develop without a PR.
+          # protection, so that we can merge main back into develop without a PR.
           ssh-key: ${{ secrets.RELEASE_KEY }}
 
       - name: Tag the released version with a version tag
